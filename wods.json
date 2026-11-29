@@ -1,5 +1,63 @@
 [
   {
+    "datum": "2026-11-29",
+    "veckodag": "Sunday",
+    "title": "Easy Does It Sunday",
+    "format": "Active Recovery · 40 min easy",
+    "workout": [
+      "A. 27 min easy aerobic, Zone 1-2",
+      "3 Rounds: 4 min Row, 400 m Walk or jog, 1 min Single-unders",
+      "Nose breathing, full sentences",
+      "B. 2 Rounds, no rush:",
+      "8/side Open books, slow",
+      "8/side Half-kneeling ankle rocks",
+      "5 Inchworms, slow",
+      "C. Hold and breathe:",
+      "60 sec/side Pigeon stretch (or seated version)",
+      "60 sec/side Child's pose with side reach",
+      "2 min Deep squat hold (hold a rack for support)",
+      "3 min Calves on a box, slow breaths"
+    ],
+    "scaling": [
+      "Swap the row for the bike, or the jog for a brisk walk.",
+      "Skip the jump rope: march in place or walk for 1 min.",
+      "Cut a round from A or B. Keep every stretch pain-free and easy."
+    ],
+    "stimulus": "Recovery only. Keep your effort at a conversational level and finish feeling better than you started. If you cannot speak in full sentences, slow down.",
+    "strategy": [
+      "Row at a pace you could hold for an hour.",
+      "Walk the 400 m if your legs are heavy. That is fine.",
+      "Breathe out slowly in every stretch. Never force the range."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written. Stay in Zone 1-2 the whole time, no pushing the pace."
+      },
+      {
+        "name": "Intermediate",
+        "text": "Row 3 min, walk 400 m, 45 sec rope or march. Do 1 round of B."
+      },
+      {
+        "name": "Beginner",
+        "text": "Bike 3 min, walk 400 m, skip the rope. Do 1 round of B, hold stretches 30-45 sec."
+      }
+    ],
+    "focus": [
+      "recovery",
+      "mobility",
+      "aerobic base",
+      "hips and ankles"
+    ],
+    "caption": "Rest is part of the plan. Today we move easy and reset for the week. 💪\n\nEASY DOES IT SUNDAY\nActive Recovery · 40 min easy\n\nA. 27 min easy aerobic, Zone 1-2\n3 Rounds:\n4 min Row\n400 m Walk or jog\n1 min Single-unders\nNose breathing, full sentences\n\nB. 2 Rounds, no rush:\n8/side Open books, slow\n8/side Half-kneeling ankle rocks\n5 Inchworms, slow\n\nC. Hold and breathe:\n60 sec/side Pigeon stretch (or seated version)\n60 sec/side Child's pose with side reach\n2 min Deep squat hold (hold a rack for support)\n3 min Calves on a box, slow breaths\n\nScaled options:\n- Swap the row for the bike, or the jog for a brisk walk.\n- Skip the jump rope: march in place or walk for 1 min.\n- Cut a round from A or B. Keep every stretch pain-free and easy.\n\nCoach note: This is recovery only. Keep your effort conversational and finish feeling better than you started. If you cannot speak in full sentences, slow down. Injured or unsure? Scale it and talk to a coach or doctor.\n\nHow did it feel? Drop your notes in the comments. ⏱️\n\nSend this to a training partner or tag them so you both recover well.\n\n#wod #workoutoftheday #functionalfitness #conditioning",
+    "bilder": [
+      "bilder/2026-11-29-1.jpg",
+      "bilder/2026-11-29-2.jpg",
+      "bilder/2026-11-29-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2026-11-28",
     "veckodag": "Saturday",
     "title": "Carry Your Half",
