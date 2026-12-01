@@ -1,5 +1,61 @@
 [
   {
+    "datum": "2026-12-02",
+    "veckodag": "Wednesday",
+    "title": "Hold Tight, Skip Fast",
+    "format": "Skill EMOM 10 + AMRAP 12",
+    "workout": [
+      "A. Skill · EMOM 10 min",
+      "Odd: 15-20 sec L-sit hold (floor, boxes or rings)",
+      "Even: 30 sec Double-unders, count the clean ones",
+      "Rest 3 min, then:",
+      "B. AMRAP 12 min",
+      "10 Wall balls (9/6 kg · 20/14 lb)",
+      "8 KB sumo deadlift high pulls (24/16 kg · 53/35 lb)",
+      "100 m Run",
+      "Score A = longest hold + clean double-unders",
+      "Score B = rounds + reps"
+    ],
+    "scaling": [
+      "L-sit: tuck hold, or one leg extended at a time. Double-unders: 60 single-unders in the 30 sec.",
+      "Wall balls: lighter ball (6/4 kg · 14/9 lb) or a lower target. High pulls: 16/12 kg · 35/26 lb.",
+      "Run: swap for a brisk 100 m walk or a 100 m row if you need to protect your legs."
+    ],
+    "stimulus": "Part A is about control and rhythm: stay tight, stay smooth and chase quality, not fatigue. Part B should feel steady and breathable. Pick a pace you can hold for all 12 minutes and keep moving.",
+    "strategy": [
+      "Part A: stop each hold while it is still clean.",
+      "Break wall balls early: 5-5 or 4-3-3. Do not red-line.",
+      "Use the 100 m run to breathe down, not to sprint."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written: full L-sit holds, double-unders, wall balls 9/6 kg, KB 24/16 kg."
+      },
+      {
+        "name": "Intermediate",
+        "text": "Tuck L-sit 15 sec, 60 single-unders, wall ball 6/4 kg, KB 16/12 kg."
+      },
+      {
+        "name": "Beginner",
+        "text": "Knees-up tuck hold 10 sec, 40 single-unders, 4/3 kg ball, KB 12/8 kg, walk 100 m."
+      }
+    ],
+    "focus": [
+      "gymnastics",
+      "core",
+      "coordination",
+      "engine"
+    ],
+    "caption": "Tight core, quick feet, steady engine. 🔥\n\nWednesday WOD: Hold Tight, Skip Fast\n\nA. Skill · EMOM 10 min\nOdd: 15-20 sec L-sit hold (floor, boxes or rings)\nEven: 30 sec Double-unders, count the clean ones\n\nRest 3 min, then:\n\nB. AMRAP 12 min\n10 Wall balls (9/6 kg · 20/14 lb)\n8 KB sumo deadlift high pulls (24/16 kg · 53/35 lb)\n100 m Run\n\nScore A = longest hold + clean double-unders\nScore B = rounds + reps\n\nScaled options:\n- L-sit: tuck hold, or one leg extended at a time. Double-unders: 60 single-unders in the 30 sec.\n- Wall balls: 6/4 kg · 14/9 lb. High pulls: 16/12 kg · 35/26 lb.\n- Run: swap for a brisk 100 m walk or a 100 m row.\n\nCoach note: Part A is about control and rhythm. Stay tight and stop each hold while it is still clean. Part B should feel steady. Pick a pace you can hold for all 12 minutes and keep moving. Injured or unsure? Scale it and talk to a coach or doctor. 💪\n\nPost your hold times and rounds + reps in the comments!\n\nSend this to your training partner or tag them in.\n\n#wod #workoutoftheday #functionalfitness #metcon #amrap",
+    "bilder": [
+      "bilder/2026-12-02-1.jpg",
+      "bilder/2026-12-02-2.jpg",
+      "bilder/2026-12-02-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2026-12-01",
     "veckodag": "Tuesday",
     "title": "Engine in Three Blocks",
