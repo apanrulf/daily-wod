@@ -1,5 +1,57 @@
 [
   {
+    "datum": "2026-12-04",
+    "veckodag": "Friday",
+    "title": "Clean, Drop, Row",
+    "format": "5 Rounds For Time · 14 min cap",
+    "workout": [
+      "5 Rounds For Time:",
+      "8 Hang power cleans (50/35 kg · 110/75 lb)",
+      "10 Bar-facing burpees",
+      "12/9 cal Row",
+      "Time cap: 14 min",
+      "Score = total time (or reps completed at the cap)"
+    ],
+    "scaling": [
+      "Hang power cleans: 40/30 kg · 85/65 lb, or DB hang cleans (2x 12.5/10 kg · 2x 27.5/22 lb)",
+      "Burpees: step back, no jump, no push-up at the bottom if needed",
+      "Row: 10/7 cal, or swap for 8/6 cal Assault/Echo bike"
+    ],
+    "stimulus": "A steady triplet that should take about 10-13 minutes. Pick a bar weight you can move in singles or doubles without stopping, and keep your pace the same each round.",
+    "strategy": [
+      "Cleans: 4-4 or unbroken. Reset your grip before the first rep.",
+      "Burpees: stay smooth and keep moving, no sprint.",
+      "Row at a hard but even pace. Save your legs for round 4."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written: 50/35 kg hang power cleans, bar-facing burpees, 12/9 cal row."
+      },
+      {
+        "name": "Intermediate",
+        "text": "Cleans at 40/30 kg (85/65 lb), burpees as written, row 10/8 cal."
+      },
+      {
+        "name": "Beginner",
+        "text": "DB hang cleans 2x 10/7.5 kg (2x 22/15 lb), step-back burpees, row 8/6 cal."
+      }
+    ],
+    "focus": [
+      "full body",
+      "engine",
+      "posterior chain",
+      "clean"
+    ],
+    "caption": "Friday means a triplet and a running clock. No complicated plan today, just move well and keep moving. 💪\n\n5 Rounds For Time:\n8 Hang power cleans (50/35 kg · 110/75 lb)\n10 Bar-facing burpees\n12/9 cal Row\nTime cap: 14 min\n\nScaled options:\n- Cleans at 40/30 kg (85/65 lb), or DB hang cleans (2x 12.5/10 kg · 2x 27.5/22 lb)\n- Step-back burpees, no jump\n- Row 10/7 cal, or swap for 8/6 cal on the bike\n\nCoach note: This is a steady triplet that should take about 10-13 minutes. Pick a bar weight you can move in singles or doubles. Keep the same pace every round and don't blow up on round 1.\n\nInjured or unsure? Scale it and talk to a coach or doctor.\n\nPost your time (or reps at the cap) in the comments. ⏱️\n\nSend this to your training partner or tag them and go get it done together.\n\n#wod #workoutoftheday #functionalfitness #fortime #conditioning",
+    "bilder": [
+      "bilder/2026-12-04-1.jpg",
+      "bilder/2026-12-04-2.jpg",
+      "bilder/2026-12-04-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2026-12-03",
     "veckodag": "Thursday",
     "title": "Hang Snatch, Hustle",
