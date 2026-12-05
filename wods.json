@@ -1,5 +1,63 @@
 [
   {
+    "datum": "2026-12-05",
+    "veckodag": "Saturday",
+    "title": "Tag Team Chipper",
+    "format": "Partner Chipper · For Time · 32 min cap",
+    "workout": [
+      "Teams of 2 · one works, one rests",
+      "Team Chipper For Time:",
+      "60/45 cal Assault/Echo bike",
+      "60 KB swings (24/16 kg · 53/35 lb)",
+      "40 Pull-ups",
+      "40 DB thrusters (2x 12.5/10 kg · 2x 27.5/22 lb)",
+      "50 Box jump-overs (60/50 cm · 24/20 in)",
+      "30 Hand-release push-ups",
+      "800 m Run (split in 200 m chunks or more)",
+      "Split reps any way you like",
+      "Time cap: 32 min",
+      "Score = team time (or last movement reached)"
+    ],
+    "scaling": [
+      "Pull-ups: banded or jumping pull-ups, or ring rows. Box jump-overs: step over.",
+      "Thrusters: lighter DBs or goblet squats. Push-ups: from the knees or hands on a box.",
+      "Run: swap 800 m for 12/9 cal bike or row."
+    ],
+    "stimulus": "A long team chipper that rewards smart splits. Expect 24-30 minutes of steady work with short, planned handoffs. Rest is only useful if you manage it, so keep transitions fast and never let a partner sit idle too long.",
+    "strategy": [
+      "Split in sets you can finish unbroken: 10-15 on pull-ups.",
+      "Swap before form drops, not after. Short, early swaps win.",
+      "Save a little for the run. Split it 200 m at a time."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written. Strict standards on pull-ups and full chest-to-floor push-ups."
+      },
+      {
+        "name": "Intermediate",
+        "text": "Bike 45/35 cal, KB 20/12 kg, DBs 2x 10/7.5 kg, step-overs, band pull-ups."
+      },
+      {
+        "name": "Beginner",
+        "text": "Bike 30/25 cal, KB 12/8 kg, 25 ring rows, 25 thrusters, 30 step-ups, 400 m run."
+      }
+    ],
+    "focus": [
+      "engine",
+      "legs",
+      "pull",
+      "running"
+    ],
+    "caption": "Tag in, tag out. Today is a team chipper where the splits matter as much as the fitness. 🔥\n\nTAG TEAM CHIPPER\nTeams of 2 · one works, one rests\nFor Time · 32 min cap\n\n60/45 cal Assault/Echo bike\n60 KB swings (24/16 kg · 53/35 lb)\n40 Pull-ups\n40 DB thrusters (2x 12.5/10 kg · 2x 27.5/22 lb)\n50 Box jump-overs (60/50 cm · 24/20 in)\n30 Hand-release push-ups\n800 m Run (split in 200 m chunks or more)\n\nSplit reps any way you like. Only one partner works at a time.\n\nScaling:\n- Pull-ups: banded, jumping or ring rows. Box jump-overs: step over.\n- Thrusters: lighter DBs or goblet squats. Push-ups: knees or hands on a box.\n- Run: swap 800 m for 12/9 cal bike or row.\n\nCoach note: Long chipper, steady pace. Swap early, keep transitions quick and don't let the rest turn into a coffee break. Save something for the run. If you're injured or unsure, scale it and talk to a coach or doctor.\n\nPost your team time (or the last movement you reached) in the comments. 💪\n\nSend this to your training partner or tag them below.\n\n#wod #workoutoftheday #functionalfitness #conditioning #fortime",
+    "bilder": [
+      "bilder/2026-12-05-1.jpg",
+      "bilder/2026-12-05-2.jpg",
+      "bilder/2026-12-05-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2026-12-04",
     "veckodag": "Friday",
     "title": "Clean, Drop, Row",
