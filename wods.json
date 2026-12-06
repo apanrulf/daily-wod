@@ -1,5 +1,63 @@
 [
   {
+    "datum": "2026-12-06",
+    "veckodag": "Sunday",
+    "title": "Slow Burn Sunday",
+    "format": "Active Recovery · 40 min easy",
+    "workout": [
+      "A. 24 min easy aerobic, Zone 1-2",
+      "4 Rounds: 3 min Easy jog or walk, 3 min Bike",
+      "Nose breathing, full sentences",
+      "B. 2 Rounds, no rush:",
+      "8/side Thread the needle, slow",
+      "6/side Standing hip circles, big and smooth",
+      "8 Glute bridges, 3 sec pause at the top",
+      "C. Hold and breathe:",
+      "60 sec/side Half-kneeling hip flexor stretch",
+      "60 sec/side Seated hamstring stretch",
+      "60 sec Chest stretch, forearm on a rack",
+      "3 min Legs on a box, hands on belly, slow breaths"
+    ],
+    "scaling": [
+      "Walk every jog interval. Swap the bike for an easy row if you like.",
+      "Use a seated or supported version of any stretch.",
+      "Pain or unsure about a movement? Skip it and talk to a coach or doctor."
+    ],
+    "stimulus": "This is recovery, not a workout. Keep every minute conversational, finish fresher than you started, and let the body soak up the week.",
+    "strategy": [
+      "If you can't speak in full sentences, slow down.",
+      "Move in and out of each stretch gently. No forcing range.",
+      "Breathe out long on every hold."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written. Zone 1-2 only, no hard efforts anywhere."
+      },
+      {
+        "name": "Intermediate",
+        "text": "3 rounds of 3 min jog/3 min bike (18 min). Do 1 round of part B."
+      },
+      {
+        "name": "Beginner",
+        "text": "20 min easy walk plus bike. Do part C only with seated stretches."
+      }
+    ],
+    "focus": [
+      "recovery",
+      "mobility",
+      "aerobic base",
+      "hips and chest"
+    ],
+    "caption": "Rest is part of the plan. Today we move easy and reset. 💪\n\nSLOW BURN SUNDAY · Active Recovery · 40 min easy\n\nA. 24 min easy aerobic, Zone 1-2\n4 Rounds: 3 min easy jog or walk, 3 min Bike\nNose breathing, full sentences\n\nB. 2 Rounds, no rush:\n8/side Thread the needle, slow\n6/side Standing hip circles, big and smooth\n8 Glute bridges, 3 sec pause at the top\n\nC. Hold and breathe:\n60 sec/side Half-kneeling hip flexor stretch\n60 sec/side Seated hamstring stretch\n60 sec Chest stretch, forearm on a rack\n3 min Legs on a box, hands on belly, slow breaths\n\nScaled options:\n- Walk every jog interval, or swap the bike for an easy row.\n- Use a seated or supported version of any stretch.\n- Injured or unsure? Scale it and talk to a coach or doctor.\n\nCoach note: This is not a workout. Keep it conversational and finish fresher than you started. If you can't speak in full sentences, slow down.\n\nDid the session? Drop your total time and how you feel in the comments. 🔥\n\nSend this to a training partner or tag them so you both recover well.\n\n#wod #workoutoftheday #functionalfitness #conditioning",
+    "bilder": [
+      "bilder/2026-12-06-1.jpg",
+      "bilder/2026-12-06-2.jpg",
+      "bilder/2026-12-06-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2026-12-05",
     "veckodag": "Saturday",
     "title": "Tag Team Chipper",
