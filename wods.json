@@ -1,5 +1,61 @@
 [
   {
+    "datum": "2026-12-07",
+    "veckodag": "Monday",
+    "title": "Pull Heavy, Push Fast",
+    "format": "Strength + For Time · 9 min cap",
+    "workout": [
+      "A. Deadlift · 18 min",
+      "Build to a heavy set of 3 (RPE 8-9)",
+      "Then 3 x 5 at ~75% of your heavy 3",
+      "Rest 2 min between back-off sets",
+      "Rest 3 min, then:",
+      "B. 3 Rounds For Time (9 min cap)",
+      "12 Wall balls (9/6 kg · 20/14 lb)",
+      "10 Push-ups",
+      "10/8 cal Assault/Echo bike",
+      "Score A = heavy 3 load",
+      "Score B = total time (or reps at the cap)"
+    ],
+    "scaling": [
+      "A: Keep the heavy 3 at RPE 7-8 and stop if your back position slips.",
+      "B: Wall balls to a lighter ball, push-ups on a box or rack, bike 8/6 cal."
+    ],
+    "stimulus": "Part A is about a heavy, clean pull with good positions. Part B is a quick, sweaty push-and-pedal piece to keep the legs and back fresh. Aim for 2:30-3:00 per round and keep the push-ups unbroken for as long as you can.",
+    "strategy": [
+      "Build in 3-4 jumps. Save your best pull for the heavy 3.",
+      "Wall balls: 2 sets of 6 and move on before you fatigue.",
+      "Push-ups: break early, e.g. 5-5. Go hard on the bike."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written: heavy 3 at RPE 8-9, 9/6 kg ball, strict push-ups, 10/8 cal."
+      },
+      {
+        "name": "Intermediate",
+        "text": "Heavy 3 at RPE 7-8. Hands-elevated push-ups on a barbell in a rack. Bike 8/6 cal."
+      },
+      {
+        "name": "Beginner",
+        "text": "Deadlift 3 x 5 moderate, focus on form. Wall balls 6/4 kg, push-ups on a box, bike 6/5 cal."
+      }
+    ],
+    "focus": [
+      "posterior chain",
+      "deadlift",
+      "push",
+      "engine"
+    ],
+    "caption": "Monday means heavy pulls and a quick finish. Let's go. 🔥\n\nPULL HEAVY, PUSH FAST\nStrength + For Time · 9 min cap\n\nA. Deadlift · 18 min\nBuild to a heavy set of 3 (RPE 8-9)\nThen 3 x 5 at ~75% of your heavy 3\nRest 2 min between back-off sets\n\nRest 3 min, then:\n\nB. 3 Rounds For Time (9 min cap)\n12 Wall balls (9/6 kg · 20/14 lb)\n10 Push-ups\n10/8 cal Assault/Echo bike\n\nScaling:\nA: Keep the heavy 3 at RPE 7-8 and stop if your back position slips.\nB: Lighter ball, push-ups on a box or rack, bike 8/6 cal.\n\nCoach note: The deadlift is about a clean, solid pull, not a grind. The metcon is short and fast: aim for 2:30-3:00 per round and break the push-ups early so you stay moving. If you have an injury or you're unsure about a movement, scale it and talk to a coach or doctor. 💪\n\nPost your heavy 3 and your Part B time in the comments!\n\nSend this to your training partner or tag them.\n\n#wod #strengthtraining #metcon #functionalfitness",
+    "bilder": [
+      "bilder/2026-12-07-1.jpg",
+      "bilder/2026-12-07-2.jpg",
+      "bilder/2026-12-07-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2026-12-06",
     "veckodag": "Sunday",
     "title": "Slow Burn Sunday",
