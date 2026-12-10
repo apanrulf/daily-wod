@@ -1,5 +1,57 @@
 [
   {
+    "datum": "2026-12-11",
+    "veckodag": "Friday",
+    "title": "Thrust, Pull, Sprint",
+    "format": "4 Rounds For Time · 15 min cap",
+    "workout": [
+      "4 Rounds For Time:",
+      "12 Barbell thrusters (35/25 kg · 75/55 lb)",
+      "9 Chest-to-bar pull-ups",
+      "200 m Run",
+      "Time cap: 15 min",
+      "Score = total time (or reps completed at the cap)"
+    ],
+    "scaling": [
+      "Thrusters: lighten the bar, or use DBs (2x 10/7.5 kg · 2x 22/15 lb).",
+      "Chest-to-bar: regular pull-ups, banded pull-ups or ring rows.",
+      "Run: 250 m row or 12/9 cal bike. Any pain or doubt, scale and ask a coach or doctor."
+    ],
+    "stimulus": "A steady-burn triplet, finishing in about 11-14 min. Keep the bar light enough to go unbroken or in two sets, and treat the run as active recovery for your arms.",
+    "strategy": [
+      "Thrusters: 6-6 from round 1, don't wait until you're fried.",
+      "Pull-ups: stop one rep before failure, then shake out on the run.",
+      "Run at a pace you can hold. Hammer round 4, not round 1."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written: 35/25 kg thrusters, chest-to-bar, 200 m run."
+      },
+      {
+        "name": "Intermediate",
+        "text": "25/15 kg (55/35 lb) thrusters, regular pull-ups (7 reps), 200 m run."
+      },
+      {
+        "name": "Beginner",
+        "text": "Empty bar thrusters x 10, 9 ring rows, 150 m run or 8/6 cal bike."
+      }
+    ],
+    "focus": [
+      "full body",
+      "pull",
+      "engine",
+      "running"
+    ],
+    "caption": "Friday means one thing: go fast and finish strong. 🔥\n\nTHRUST, PULL, SPRINT\n4 Rounds For Time · 15 min cap\n\n12 Barbell thrusters (35/25 kg · 75/55 lb)\n9 Chest-to-bar pull-ups\n200 m Run\n\nScaled options:\n- Thrusters: lighter bar or DBs (2x 10/7.5 kg · 2x 22/15 lb)\n- Chest-to-bar: regular pull-ups, banded pull-ups or ring rows\n- Run: 250 m row or 12/9 cal bike\n\nCoach note: Aim to finish in about 11-14 min. Break the thrusters early, stop the pull-ups one rep short of failure, and use the run to shake out your arms. If you have an injury or you're unsure, scale it and talk to a coach or doctor.\n\nPost your time (or reps at the cap) in the comments. 💪\n\nSend this to your training partner or tag them in.\n\n#wod #fortime #functionalfitness #metcon",
+    "bilder": [
+      "bilder/2026-12-11-1.jpg",
+      "bilder/2026-12-11-2.jpg",
+      "bilder/2026-12-11-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2026-12-10",
     "veckodag": "Thursday",
     "title": "Dip, Drive, Dash",
