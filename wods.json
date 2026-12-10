@@ -1,5 +1,62 @@
 [
   {
+    "datum": "2026-12-10",
+    "veckodag": "Thursday",
+    "title": "Dip, Drive, Dash",
+    "format": "Every 2:00 x 6 + For Time · 9 min cap",
+    "workout": [
+      "A. Every 2:00 x 6 sets (12 min)",
+      "2 Push jerks + 1 Split jerk",
+      "Build to a heavy but crisp complex",
+      "Start ~40/30 kg · 90/65 lb",
+      "Rest 3 min, then:",
+      "B. 4 Rounds For Time (9 min cap)",
+      "10 KB goblet squats (24/16 kg · 53/35 lb)",
+      "8 Pull-ups",
+      "100 m Run",
+      "Score A = top complex load",
+      "Score B = total time (or reps at the cap)"
+    ],
+    "scaling": [
+      "A: Use a PVC pipe or empty bar and swap the split jerk for a 4th push jerk.",
+      "B: Banded or ring-row pull-ups. Goblet squats with a lighter KB (16/12 kg · 35/26 lb).",
+      "If you feel any pain or are unsure about a movement, scale it and talk to a coach or doctor."
+    ],
+    "stimulus": "Part A is about speed under the bar: a straight, fast dip and drive, and a stable catch. Part B is short and sharp. Move fast, keep the squats unbroken if you can, and save your grip for the pull-ups.",
+    "strategy": [
+      "Add load only when the last complex looked fast and clean.",
+      "Keep goblet squats unbroken, break the pull-ups early: 4-4.",
+      "Run the 100 m hard, then settle your breathing at the KB."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written. Strict-width pull-ups, full lockout on every jerk."
+      },
+      {
+        "name": "Intermediate",
+        "text": "Complex at 30/20 kg · 65/45 lb. KB 16/12 kg · 35/26 lb. Banded pull-ups."
+      },
+      {
+        "name": "Beginner",
+        "text": "Empty bar or PVC, 3 push jerks. KB 12/8 kg. Ring rows, 100 m brisk jog."
+      }
+    ],
+    "focus": [
+      "olympic lifting",
+      "jerk",
+      "overhead stability",
+      "engine"
+    ],
+    "caption": "Fast dip. Fast drive. Then sprint. 🔥\n\nA. Every 2:00 x 6 sets (12 min)\n2 Push jerks + 1 Split jerk\nBuild to a heavy but crisp complex\nStart ~40/30 kg · 90/65 lb\n\nRest 3 min, then:\n\nB. 4 Rounds For Time (9 min cap)\n10 KB goblet squats (24/16 kg · 53/35 lb)\n8 Pull-ups\n100 m Run\n\nScore A = top complex load\nScore B = total time (or reps at the cap)\n\nScaled options:\nA: PVC or empty bar, swap the split jerk for a 4th push jerk.\nB: Banded pull-ups or ring rows, lighter KB (16/12 kg · 35/26 lb).\nIf you have an injury or you're unsure, scale it and talk to a coach or doctor.\n\nCoach note: Part A is speed under the bar. Keep the dip straight and drive fast. Only add weight when the last complex looked clean. Part B is short and sharp: unbroken goblets, break the pull-ups early, run hard. ⏱️\n\nPost your top complex load and your time in the comments.\n\nSend this to your training partner or tag them.\n\n#wod #workoutoftheday #functionalfitness #metcon #strengthtraining",
+    "bilder": [
+      "bilder/2026-12-10-1.jpg",
+      "bilder/2026-12-10-2.jpg",
+      "bilder/2026-12-10-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2026-12-09",
     "veckodag": "Wednesday",
     "title": "Single Leg, Steady Arms",
