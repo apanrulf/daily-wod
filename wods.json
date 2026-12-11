@@ -1,5 +1,61 @@
 [
   {
+    "datum": "2026-12-12",
+    "veckodag": "Saturday",
+    "title": "Row, Press, Rotate",
+    "format": "Partner · 5 Rounds For Time · 34 min cap",
+    "workout": [
+      "Teams of 2 · one works, one rests",
+      "5 Rounds For Time (team):",
+      "30/24 cal Row",
+      "20 Barbell push presses (40/30 kg · 90/65 lb)",
+      "24 V-ups",
+      "24/18 cal Assault/Echo bike",
+      "Split reps any way you like",
+      "Only one partner works at a time",
+      "Time cap: 34 min",
+      "Score = team time (or rounds at the cap)"
+    ],
+    "scaling": [
+      "Push press: lighter bar (30/20 kg · 65/45 lb) or DB push press, strict press if the dip feels off.",
+      "V-ups: sit-ups or tuck-ups. Row/bike: cut calories by 25%.",
+      "Any pain or doubt? Scale it and talk to a coach or doctor."
+    ],
+    "stimulus": "A steady team grind built on machines, a light-to-moderate press and core work. Keep every effort strong but repeatable, and aim for about 5-6 min per round as a team.",
+    "strategy": [
+      "Swap on the machines in big chunks (10-15 cal) to keep it smooth.",
+      "Do push presses in sets of 5-7 so the bar never gets heavy.",
+      "Be a ready partner: hand off fast, with no dead time at the switch."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written: 40/30 kg push presses, full calories, V-ups."
+      },
+      {
+        "name": "Intermediate",
+        "text": "Push press 30/20 kg (65/45 lb), row 24/18 cal, bike 20/15 cal, sit-ups."
+      },
+      {
+        "name": "Beginner",
+        "text": "4 rounds, DB push press 2x 7.5/5 kg, row 20/15 cal, bike 16/12 cal, sit-ups."
+      }
+    ],
+    "focus": [
+      "engine",
+      "shoulders",
+      "core",
+      "monostructural"
+    ],
+    "caption": "Saturday partner day. Grab a teammate and share the work. 💪\n\nRow, Press, Rotate\nPartner · 5 Rounds For Time · 34 min cap\n\nTeams of 2 · one works, one rests\n5 Rounds For Time (team):\n30/24 cal Row\n20 Barbell push presses (40/30 kg · 90/65 lb)\n24 V-ups\n24/18 cal Assault/Echo bike\n\nSplit reps any way you like. Only one partner works at a time.\nTime cap: 34 min\nScore = team time (or rounds at the cap)\n\nScaled options:\n- Push press: lighter bar (30/20 kg · 65/45 lb) or DB push press\n- V-ups: sit-ups or tuck-ups\n- Row/bike: cut calories by 25%\n- Beginner: 4 rounds, DB push press 2x 7.5/5 kg, row 20/15 cal, bike 16/12 cal\n\nCoach note: Keep every effort strong but repeatable. Swap on the machines in big chunks, keep the presses in small sets, and make your handoffs quick. Aim for about 5-6 min per round as a team. If you have an injury or are unsure, scale it and talk to a coach or doctor.\n\nPost your team time or rounds in the comments. ⏱️\n\nSend this to your training partner or tag them below.\n\n#wod #workoutoftheday #functionalfitness #conditioning #fortime",
+    "bilder": [
+      "bilder/2026-12-12-1.jpg",
+      "bilder/2026-12-12-2.jpg",
+      "bilder/2026-12-12-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2026-12-11",
     "veckodag": "Friday",
     "title": "Thrust, Pull, Sprint",
