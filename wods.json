@@ -1,5 +1,60 @@
 [
   {
+    "datum": "2026-12-15",
+    "veckodag": "Tuesday",
+    "title": "Five Gears",
+    "format": "5 Rounds For Time · 30 min cap",
+    "workout": [
+      "5 Rounds For Time:",
+      "400 m Run",
+      "16/12 cal Assault/Echo bike",
+      "40 Double-unders (or 80 Single-unders)",
+      "15 KB swings (24/16 kg · 53/35 lb)",
+      "12 Sit-ups",
+      "Time cap: 30 min",
+      "Target: 5:00-5:45 per round",
+      "Score = total time (or rounds + reps at the cap)"
+    ],
+    "scaling": [
+      "Run 300 m or row 350/280 m. Bike 12/9 cal.",
+      "Swings with a lighter KB (16/12 kg · 35/26 lb). Do 4 rounds if needed.",
+      "Not sure about your knees, back or shoulders? Scale it and talk to a coach or doctor."
+    ],
+    "stimulus": "A steady engine grind with five stations in each round. Pick a pace you can hold for 25+ minutes and keep every round within 20 seconds of the last. The legs did heavy work yesterday, so run smooth and save your push for rounds 4 and 5.",
+    "strategy": [
+      "Rounds 1-3 should feel easy. Go harder in round 4.",
+      "Run the first 400 m at a pace where you can still talk.",
+      "Split swings 8-7 and sit-ups 6-6 to keep moving."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written: 5 rounds, 400 m run, double-unders, KB 24/16 kg."
+      },
+      {
+        "name": "Intermediate",
+        "text": "4 rounds, 400 m run, 40 Single-unders x2, KB 20/12 kg · 44/26 lb."
+      },
+      {
+        "name": "Beginner",
+        "text": "4 rounds, 200 m run, bike 10/8 cal, 60 Single-unders, KB 12/8 kg · 26/18 lb."
+      }
+    ],
+    "focus": [
+      "engine",
+      "monostructural",
+      "running",
+      "coordination"
+    ],
+    "caption": "Five stations, five rounds, one steady pace. Hold it. 🔥\n\nFIVE GEARS\n5 Rounds For Time · 30 min cap\n\n400 m Run\n16/12 cal Assault/Echo bike\n40 Double-unders (or 80 Single-unders)\n15 KB swings (24/16 kg · 53/35 lb)\n12 Sit-ups\n\nTarget: 5:00-5:45 per round.\n\nScaled options:\n- Run 300 m or row 350/280 m. Bike 12/9 cal.\n- Lighter KB (16/12 kg · 35/26 lb). Do 4 rounds if needed.\n- Intermediate: 4 rounds, KB 20/12 kg · 44/26 lb.\n- Beginner: 4 rounds, 200 m run, bike 10/8 cal, 60 Single-unders, KB 12/8 kg · 26/18 lb.\n\nCoach note: This is an engine day. Pick a pace you can hold for 25+ minutes and keep every round within 20 seconds of the last. Your legs worked hard yesterday, so run smooth and save your push for rounds 4 and 5.\n\nIf you have an injury or you're unsure about a movement, scale it and talk to a coach or doctor.\n\nPost your time or rounds + reps in the comments. ⏱️\n\nSend this to a training partner or tag them and go do it together.\n\n#wod #workoutoftheday #functionalfitness #fortime #conditioning",
+    "bilder": [
+      "bilder/2026-12-15-1.jpg",
+      "bilder/2026-12-15-2.jpg",
+      "bilder/2026-12-15-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2026-12-14",
     "veckodag": "Monday",
     "title": "Squat Heavy, Dip Fast",
