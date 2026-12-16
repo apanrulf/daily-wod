@@ -1,5 +1,62 @@
 [
   {
+    "datum": "2026-12-16",
+    "veckodag": "Wednesday",
+    "title": "Upside Down, Right Side Up",
+    "format": "Skill EMOM 10 + AMRAP 12",
+    "workout": [
+      "A. Skill · EMOM 10 min",
+      "Odd: 20-30 sec Wall-facing handstand hold",
+      "Even: 5 Wall walks, slow",
+      "Rest 3 min, then:",
+      "B. AMRAP 12 min",
+      "10 Barbell deadlifts (70/50 kg · 155/110 lb)",
+      "8 Pull-ups",
+      "10/8 cal Row",
+      "Score A = longest clean hold",
+      "Score B = rounds + reps"
+    ],
+    "scaling": [
+      "Handstand: pike hold with feet on a box, or a 20 sec chest-to-wall hold.",
+      "Wall walks: walk up only halfway, or do 5 slow bear-crawl shoulder taps.",
+      "Pull-ups: banded or ring rows. Deadlifts: lighter bar or 2 KBs."
+    ],
+    "stimulus": "Part A is about calm, quality shoulder positions. Stack the ribs over the hips and push the floor away. Part B is a steady, grindy piece. Keep moving and keep the deadlifts crisp.",
+    "strategy": [
+      "Stop each hold while it's still clean. Don't chase ugly seconds.",
+      "Unbroken deadlifts, pull-ups in 2 sets, row at a hard but even pace.",
+      "Aim for 4-5 rounds. Don't sprint round 1."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written: wall-facing handstand holds and 70/50 kg deadlifts."
+      },
+      {
+        "name": "Intermediate",
+        "text": "Chest-to-wall hold 20 sec, 60/40 kg (135/90 lb), banded pull-ups."
+      },
+      {
+        "name": "Beginner",
+        "text": "Pike hold on a box, 40/30 kg (90/65 lb), ring rows, 8/6 cal row."
+      }
+    ],
+    "focus": [
+      "gymnastics",
+      "shoulders",
+      "posterior chain",
+      "pull",
+      "engine"
+    ],
+    "caption": "Flip the script today. Handstand skill first, then a 12-minute grinder. 💪\n\nA. Skill · EMOM 10 min\nOdd: 20-30 sec Wall-facing handstand hold\nEven: 5 Wall walks, slow\n\nRest 3 min, then:\n\nB. AMRAP 12 min\n10 Barbell deadlifts (70/50 kg · 155/110 lb)\n8 Pull-ups\n10/8 cal Row\n\nScore A = longest clean hold\nScore B = rounds + reps\n\nScaled options:\n- Handstand: pike hold with feet on a box, or a 20 sec chest-to-wall hold\n- Wall walks: walk up only halfway\n- Pull-ups: banded or ring rows\n- Deadlifts: lighter bar or 2 KBs\n\nCoach note: Part A is about calm, quality shoulder positions. Stack the ribs over the hips and push the floor away. Part B is a steady grind, so keep moving and keep the deadlifts crisp. Aim for 4-5 rounds and don't sprint round 1.\n\nNew to inversions, or have an injury or a niggle? Scale it and talk to a coach or doctor.\n\nPost your hold time and your rounds + reps in the comments. ⏱️\n\nSend this to a training partner or tag the one who needs a handstand push today.\n\n#wod #workoutoftheday #functionalfitness #amrap #conditioning",
+    "bilder": [
+      "bilder/2026-12-16-1.jpg",
+      "bilder/2026-12-16-2.jpg",
+      "bilder/2026-12-16-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2026-12-15",
     "veckodag": "Tuesday",
     "title": "Five Gears",
