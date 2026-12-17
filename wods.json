@@ -1,5 +1,63 @@
 [
   {
+    "datum": "2026-12-17",
+    "veckodag": "Thursday",
+    "title": "Pull, Catch, Squat, Go",
+    "format": "Every 2:00 x 6 + For Time · 9 min cap",
+    "workout": [
+      "A. Every 2:00 x 6 sets (12 min)",
+      "1 Power clean + 2 Front squats",
+      "Build to a heavy but crisp complex",
+      "Start ~50/35 kg · 110/75 lb",
+      "Rest 3 min, then:",
+      "B. 4 Rounds For Time (9 min cap)",
+      "9/7 cal Assault/Echo bike",
+      "6 Toes-to-bar",
+      "8 Push-ups",
+      "Score A = top complex load",
+      "Score B = total time (or reps at the cap)"
+    ],
+    "scaling": [
+      "A: Hang power clean + 1 front squat, lighter load, same crisp speed.",
+      "B: Toes-to-bar to hanging knee raises or V-ups. Push-ups from an elevated surface.",
+      "Any pain or doubt? Scale it and talk to a coach or doctor."
+    ],
+    "stimulus": "Part A is about speed under the bar and clean positions, not grinding. Part B is short and sharp: hold a hard, steady pace and keep the transitions quick.",
+    "strategy": [
+      "A: Add load only when the last rep was fast and clean.",
+      "Bike hard but smooth. Save your grip for the toes-to-bar.",
+      "Break toes-to-bar early (3-3) and push-ups before they slow you."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written: power clean + 2 front squats, toes-to-bar, bike 9/7 cal."
+      },
+      {
+        "name": "Intermediate",
+        "text": "Complex at 40/30 kg · 90/65 lb. Knee raises. Bike 8/6 cal. Push-ups as written."
+      },
+      {
+        "name": "Beginner",
+        "text": "Hang power clean + 1 front squat, 30/20 kg · 65/45 lb. Bike 7/5 cal. Knee raises, incline push-ups."
+      }
+    ],
+    "focus": [
+      "olympic lifting",
+      "clean",
+      "legs",
+      "core",
+      "engine"
+    ],
+    "caption": "Thursday = barbell day. Fast under the bar, then a short, sharp finisher. 🔥\n\nPull, Catch, Squat, Go\n\nA. Every 2:00 x 6 sets (12 min)\n1 Power clean + 2 Front squats\nBuild to a heavy but crisp complex. Start ~50/35 kg · 110/75 lb.\n\nRest 3 min, then:\n\nB. 4 Rounds For Time (9 min cap)\n9/7 cal Assault/Echo bike\n6 Toes-to-bar\n8 Push-ups\n\nScore A = top complex load\nScore B = total time (or reps at the cap)\n\nScaled options:\nA: Hang power clean + 1 front squat, lighter load, same crisp speed.\nB: Toes-to-bar to hanging knee raises or V-ups. Push-ups from an elevated surface.\nAny pain or doubt? Scale it and talk to a coach or doctor.\n\nCoach note: Part A is about speed under the bar and clean positions, not grinding. Add load only when the last rep was fast. Part B is short and sharp: hold a hard, steady pace, break toes-to-bar early and keep the transitions quick. 💪\n\nPost your top complex load and your time in the comments!\n\nSend this to a training partner or tag them. Hit it together.\n\n#wod #workoutoftheday #functionalfitness #strengthtraining #fortime",
+    "bilder": [
+      "bilder/2026-12-17-1.jpg",
+      "bilder/2026-12-17-2.jpg",
+      "bilder/2026-12-17-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2026-12-16",
     "veckodag": "Wednesday",
     "title": "Upside Down, Right Side Up",
