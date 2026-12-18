@@ -1,5 +1,58 @@
 [
   {
+    "datum": "2026-12-18",
+    "veckodag": "Friday",
+    "title": "Row, Throw, Hop",
+    "format": "5 Rounds For Time · 14 min cap",
+    "workout": [
+      "5 Rounds For Time:",
+      "12/9 cal Row",
+      "12 Wall balls (9/6 kg · 20/14 lb)",
+      "6 Burpee box jump-overs (60/50 cm · 24/20 in)",
+      "Time cap: 14 min",
+      "Target: 2:15-2:45 per round",
+      "Score = total time (or reps completed at the cap)"
+    ],
+    "scaling": [
+      "Burpee box jump-overs: burpee + step-over, or lower box (50/40 cm · 20/16 in)",
+      "Wall balls: lighter ball (6/4 kg · 14/9 lb), or drop to 10 reps",
+      "Row: cut to 10/8 cal and hold a steady pace"
+    ],
+    "stimulus": "A fast, steady couplet-style triplet: fast but sustainable. Keep the row strong but controlled, so you can still move on the wall balls and burpees. You should be breathing hard from round 2 and holding pace through round 5.",
+    "strategy": [
+      "Row at about 85%. Save the legs for the wall balls.",
+      "Wall balls: 2 sets (7-5 or 6-6), and don't let the ball sit.",
+      "Step up on the box if round 4-5 gets ugly. Keep moving."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written: 9/6 kg wall balls, 60/50 cm box, jump-overs."
+      },
+      {
+        "name": "Intermediate",
+        "text": "Wall balls 6/4 kg, 50/40 cm box, step-overs, row 10/8 cal."
+      },
+      {
+        "name": "Beginner",
+        "text": "4 rounds, wall balls 4/3 kg, 40 cm box step-ups, row 8/6 cal."
+      }
+    ],
+    "focus": [
+      "engine",
+      "full body",
+      "legs",
+      "monostructural"
+    ],
+    "caption": "Friday. Five rounds, no excuses. 🔥\n\nROW, THROW, HOP\n5 Rounds For Time · 14 min cap\n\n12/9 cal Row\n12 Wall balls (9/6 kg · 20/14 lb)\n6 Burpee box jump-overs (60/50 cm · 24/20 in)\n\nScaled options:\n- Burpee + step-over, or lower box (50/40 cm · 20/16 in)\n- Lighter wall ball (6/4 kg · 14/9 lb) or 10 reps\n- Row 10/8 cal at a steady pace\n\nCoach note: Fast but sustainable. Row at about 85% and save your legs for the wall balls. Target 2:15-2:45 per round. Break the wall balls early and keep moving.\n\nInjured or unsure? Scale it and talk to a coach or doctor.\n\nPost your time (or reps at the cap) in the comments. 💪\n\nSend this to your training partner or tag them.\n\n#wod #fortime #metcon #functionalfitness",
+    "bilder": [
+      "bilder/2026-12-18-1.jpg",
+      "bilder/2026-12-18-2.jpg",
+      "bilder/2026-12-18-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2026-12-17",
     "veckodag": "Thursday",
     "title": "Pull, Catch, Squat, Go",
