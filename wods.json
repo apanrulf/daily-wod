@@ -1,5 +1,61 @@
 [
   {
+    "datum": "2026-12-19",
+    "veckodag": "Saturday",
+    "title": "Split the Load",
+    "format": "Partner · Team AMRAP 30",
+    "workout": [
+      "Teams of 2 · one works, one rests",
+      "Team AMRAP 30 min:",
+      "200 m Run",
+      "16 Pull-ups",
+      "20 Alt. DB snatches (22.5/15 kg · 50/35 lb)",
+      "60 Double-unders (or 120 Single-unders)",
+      "Split reps any way you like",
+      "Only one partner works at a time",
+      "Target: 4-5 rounds as a team",
+      "Score = team rounds + reps"
+    ],
+    "scaling": [
+      "Pull-ups: banded or ring rows, feet elevated",
+      "DB snatches: lighter DBs (15/10 kg · 35/22 lb) or hang DB snatches",
+      "Run: 250 m Row or 12/9 cal Bike instead of the run"
+    ],
+    "stimulus": "A steady, sustainable team engine piece with a pull, a unilateral hinge and a skill element. Keep every switch smooth and aim for steady rounds, not a sprint start.",
+    "strategy": [
+      "Pick your splits early: pull-ups in sets of 4-5.",
+      "Switch before form breaks, not after.",
+      "Pace the run, hold the same speed in every round."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written. Strict or kipping pull-ups, Double-unders, 22.5/15 kg DBs."
+      },
+      {
+        "name": "Intermediate",
+        "text": "12 Pull-ups, DBs 15/10 kg (35/22 lb), 40 Double-unders or 80 Singles."
+      },
+      {
+        "name": "Beginner",
+        "text": "Ring rows x 14, DB 10/7.5 kg (22/15 lb), 100 Single-unders, 200 m Row."
+      }
+    ],
+    "focus": [
+      "pull",
+      "engine",
+      "running",
+      "coordination"
+    ],
+    "caption": "One works, one rests. Split the load, share the grind. 💪\n\nSATURDAY PARTNER WOD: Split the Load\n\nTeams of 2 · one works, one rests\nTeam AMRAP 30 min:\n200 m Run\n16 Pull-ups\n20 Alt. DB snatches (22.5/15 kg · 50/35 lb)\n60 Double-unders (or 120 Single-unders)\n\nSplit reps any way you like. Only one partner works at a time.\nTarget: 4-5 rounds as a team.\nScore = team rounds + reps.\n\nScaling:\n- Pull-ups: banded or ring rows, feet elevated\n- DB snatches: lighter DBs (15/10 kg · 35/22 lb) or hang DB snatches\n- Run: 250 m Row or 12/9 cal Bike instead of the run\n\nCoach note: This is a steady, sustainable team engine piece. Pick your splits early, switch before form breaks and hold the same pace in every round. If you have an injury or are unsure about a movement, scale it and talk to a coach or doctor.\n\nPost your team rounds + reps in the comments. ⏱️\n\nSend this to your training partner or tag them below.\n\n#wod #workoutoftheday #functionalfitness #amrap #conditioning",
+    "bilder": [
+      "bilder/2026-12-19-1.jpg",
+      "bilder/2026-12-19-2.jpg",
+      "bilder/2026-12-19-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2026-12-18",
     "veckodag": "Friday",
     "title": "Row, Throw, Hop",
