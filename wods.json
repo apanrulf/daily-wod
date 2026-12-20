@@ -1,5 +1,63 @@
 [
   {
+    "datum": "2026-12-20",
+    "veckodag": "Sunday",
+    "title": "Reset and Unwind",
+    "format": "Active Recovery · 45 min easy",
+    "workout": [
+      "A. 25 min easy aerobic, Zone 1-2",
+      "10 min Bike, 10 min Walk or easy jog, 5 min Row",
+      "Nose breathing, full sentences",
+      "B. 2 Rounds, no rush:",
+      "8 Cat-cows, slow",
+      "30 sec/side Lat stretch, hands on a rack",
+      "30 sec/side Calf stretch against a wall",
+      "C. Hold and breathe:",
+      "60 sec/side Lying hamstring stretch (strap or band)",
+      "60 sec Child's pose, arms long",
+      "3 min Legs up the wall, slow breaths",
+      "No score today. Just show up and move."
+    ],
+    "scaling": [
+      "Short on time: 15 min easy bike or walk, then do B and C.",
+      "Stiff hamstrings: bend the knee slightly or use a longer strap.",
+      "If something hurts, skip it and check in with a coach or doctor."
+    ],
+    "stimulus": "This is a recovery day. Keep your heart rate low enough to hold a full conversation, and let the stretches feel good, never sharp. Yesterday's pulling and running get the attention in lats, calves and hamstrings.",
+    "strategy": [
+      "If you can't speak in full sentences, slow down.",
+      "Switch machines and move freely. Don't chase calories or pace.",
+      "Breathe out longer than in during every hold."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written. Easy effort the whole way, no intensity."
+      },
+      {
+        "name": "Intermediate",
+        "text": "20 min easy aerobic (bike + walk), then B and C as written."
+      },
+      {
+        "name": "Beginner",
+        "text": "15 min easy walk or bike, 1 round of B, hold C stretches 30-45 sec."
+      }
+    ],
+    "focus": [
+      "recovery",
+      "mobility",
+      "aerobic base",
+      "lats, calves and hamstrings"
+    ],
+    "caption": "Rest days make the next hard week possible. 💪 Today we reset.\n\nACTIVE RECOVERY · 45 min easy\n\nA. 25 min easy aerobic, Zone 1-2\n10 min Bike\n10 min Walk or easy jog\n5 min Row\nNose breathing, full sentences\n\nB. 2 Rounds, no rush:\n8 Cat-cows, slow\n30 sec/side Lat stretch, hands on a rack\n30 sec/side Calf stretch against a wall\n\nC. Hold and breathe:\n60 sec/side Lying hamstring stretch (strap or band)\n60 sec Child's pose, arms long\n3 min Legs up the wall, slow breaths\n\nScaled options:\n- Short on time: 15 min easy bike or walk, then B and C.\n- Stiff hamstrings: bend the knee a little or use a longer strap.\n- If something hurts, skip it and talk to a coach or doctor.\n\nCoach note: Keep it conversational and make every stretch feel good, never sharp. After yesterday's pulling and running, lats, calves and hamstrings get the attention.\n\nNo score today. Tell us in the comments how you recovered and how long you moved. ⏱️\n\nSend this to your training partner or tag them so you both recover well.\n\n#workoutoftheday #functionalfitness #conditioning #wod",
+    "bilder": [
+      "bilder/2026-12-20-1.jpg",
+      "bilder/2026-12-20-2.jpg",
+      "bilder/2026-12-20-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2026-12-19",
     "veckodag": "Saturday",
     "title": "Split the Load",
