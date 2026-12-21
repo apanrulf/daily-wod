@@ -1,5 +1,63 @@
 [
   {
+    "datum": "2026-12-21",
+    "veckodag": "Monday",
+    "title": "Press Heavy, Lunge Light",
+    "format": "Strength + For Time · 9 min cap",
+    "workout": [
+      "A. Strict press · 18 min",
+      "Build to a heavy set of 4 (RPE 8-9)",
+      "Then 3 x 4 at ~80% of your heavy 4",
+      "Rest 2 min between back-off sets",
+      "Rest 3 min, then:",
+      "B. 3 Rounds For Time (9 min cap)",
+      "12/9 cal Assault/Echo bike",
+      "12 Alt. DB reverse lunges (2x 15/10 kg · 2x 35/22 lb)",
+      "10 Ring rows",
+      "Score A = heavy 4 load",
+      "Score B = total time (or reps at the cap)"
+    ],
+    "scaling": [
+      "Press: use dumbbells or a lighter bar, keep every rep strict and smooth.",
+      "Lunges: lighter DBs or bodyweight only.",
+      "Ring rows: walk your feet back so the body is more upright."
+    ],
+    "stimulus": "Part A is a heavy, strict press with no leg drive, so keep your ribs down and glutes tight. Part B is a steady grind. Aim for 2:15-2:50 per round and don't sprint the bike.",
+    "strategy": [
+      "Build the press in clear jumps. Stop the heavy 4 with 1-2 reps left.",
+      "Bike hard but even. Save your legs for the lunges.",
+      "Break the lunges 6-6 and keep rows unbroken if you can."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written: strict press build, 12/9 cal bike, 2x 15/10 kg lunges, ring rows."
+      },
+      {
+        "name": "Intermediate",
+        "text": "Heavy 4 at RPE 8. Bike 10/8 cal, lunges 2x 12.5/7.5 kg, ring rows feet under hips."
+      },
+      {
+        "name": "Beginner",
+        "text": "DB strict press, 3 x 6 moderate. Bike 8/6 cal, 10 bodyweight lunges, 8 upright ring rows."
+      }
+    ],
+    "focus": [
+      "shoulders",
+      "strict press",
+      "push",
+      "legs",
+      "engine"
+    ],
+    "caption": "Monday means heavy work first. Strict press, no leg drive, then a short grinder to finish. 💪\n\nA. Strict press · 18 min\nBuild to a heavy set of 4 (RPE 8-9)\nThen 3 x 4 at ~80% of your heavy 4\nRest 2 min between back-off sets\n\nRest 3 min, then:\n\nB. 3 Rounds For Time (9 min cap)\n12/9 cal Assault/Echo bike\n12 Alt. DB reverse lunges (2x 15/10 kg · 2x 35/22 lb)\n10 Ring rows\n\nScore A = heavy 4 load\nScore B = total time (or reps at the cap)\n\nScaled options:\n- Press: dumbbells or a lighter bar, strict reps only\n- Lunges: lighter DBs or bodyweight\n- Ring rows: feet back, body more upright\n\nCoach note: Keep the press honest and tight. In part B, aim for 2:15-2:50 per round. Bike hard but even and save your legs for the lunges. If you have an injury or aren't sure about a movement, scale it and talk to a coach or doctor.\n\nPost your heavy 4 and your time in the comments. ⏱️\n\nSend this to a training partner or tag them in.\n\n#wod #workoutoftheday #functionalfitness #strengthtraining #metcon",
+    "bilder": [
+      "bilder/2026-12-21-1.jpg",
+      "bilder/2026-12-21-2.jpg",
+      "bilder/2026-12-21-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2026-12-20",
     "veckodag": "Sunday",
     "title": "Reset and Unwind",
