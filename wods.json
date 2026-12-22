@@ -1,5 +1,60 @@
 [
   {
+    "datum": "2026-12-22",
+    "veckodag": "Tuesday",
+    "title": "Four Stations, Six Laps",
+    "format": "EMOM 24 · 4 stations x 6 rounds",
+    "workout": [
+      "EMOM 24 min (6 rounds of 4 stations)",
+      "Min 1: 14/11 cal Row",
+      "Min 2: 12/9 cal Assault/Echo bike",
+      "Min 3: 150 m Run",
+      "Min 4: 40 Double-unders (or 80 Single-unders)",
+      "Rest whatever is left of each minute",
+      "Aim for 10-15 sec of rest every minute",
+      "Score = rounds completed within their minute",
+      "Note any minute you miss"
+    ],
+    "scaling": [
+      "Cut the calories on the row and bike so you finish each minute with a breather",
+      "Run 100 m, or use the rower or bike for the same time instead",
+      "Swap double-unders for single-unders or 30 sec of jumping jacks"
+    ],
+    "stimulus": "A steady, repeatable engine piece. Each station should take 40-50 sec, so you finish every minute with a short rest. Hold one pace from round 1 to round 6 and don't sprint the first lap.",
+    "strategy": [
+      "Pick calorie targets you can hit in 45 sec on the last round too.",
+      "Run tall and relaxed. Save the push for rounds 5 and 6.",
+      "Use the rest to breathe and reset your grip, not to check the clock."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written: 14/11 cal row, 12/9 cal bike, 150 m run, 40 double-unders."
+      },
+      {
+        "name": "Intermediate",
+        "text": "11/9 cal Row, 10/8 cal Bike, 100 m Run, 30 DU or 60 Single-unders."
+      },
+      {
+        "name": "Beginner",
+        "text": "9/7 cal Row, 8/6 cal Bike, 100 m easy Run, 40 Single-unders."
+      }
+    ],
+    "focus": [
+      "engine",
+      "monostructural",
+      "running",
+      "coordination"
+    ],
+    "caption": "Four stations. Six laps. Zero drama. 🔥\n\nTuesday = engine day.\n\nEMOM 24 min (6 rounds of 4 stations)\nMin 1: 14/11 cal Row\nMin 2: 12/9 cal Assault/Echo bike\nMin 3: 150 m Run\nMin 4: 40 Double-unders (or 80 Single-unders)\n\nRest whatever is left of each minute. Aim for 10-15 sec of rest every minute. Score = rounds completed within their minute. Note any minute you miss.\n\nScaled options:\n- Cut the calories on the row and bike so you finish each minute with a breather\n- Run 100 m, or use the rower or bike for the same time instead\n- Swap double-unders for single-unders or 30 sec of jumping jacks\n\nCoach note: This is a steady, repeatable engine piece. Each station should take 40-50 sec, so you get a short rest every minute. Hold one pace from round 1 to round 6 and don't sprint the first lap. Pick calorie targets you can hit on the last round too.\n\nIf you're injured or unsure, scale it and talk to a coach or doctor. 💪\n\nPost your rounds completed (and any missed minutes) in the comments!\n\nSend this to a training partner or tag them to get it done together.\n\n#wod #workoutoftheday #functionalfitness #conditioning #emom",
+    "bilder": [
+      "bilder/2026-12-22-1.jpg",
+      "bilder/2026-12-22-2.jpg",
+      "bilder/2026-12-22-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2026-12-21",
     "veckodag": "Monday",
     "title": "Press Heavy, Lunge Light",
