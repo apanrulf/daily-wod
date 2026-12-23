@@ -1,5 +1,62 @@
 [
   {
+    "datum": "2026-12-23",
+    "veckodag": "Wednesday",
+    "title": "Slow Pulls, Fast Legs",
+    "format": "Skill EMOM 10 + AMRAP 12",
+    "workout": [
+      "A. Skill · EMOM 10 min",
+      "Odd: 3-5 Strict pull-ups, 3-sec lowering",
+      "Even: 5 Strict knee raises or toes-to-bar",
+      "Rest 3 min, then:",
+      "B. AMRAP 12 min",
+      "10/8 cal Assault/Echo bike",
+      "8 DB front squats (2x 15/10 kg · 2x 35/22 lb)",
+      "8 Burpees",
+      "Score A = most strict pull-ups in a clean minute",
+      "Score B = rounds + reps"
+    ],
+    "scaling": [
+      "Pull-ups: banded strict pull-ups or ring rows with a slow lowering",
+      "Core: hanging knee raises, or lying leg raises on the floor",
+      "Metcon: lighter DBs, step-back burpees, or drop to 6 reps each"
+    ],
+    "stimulus": "Part A is about clean, controlled positions under light fatigue. Quality over speed. Part B is a steady, medium-paced grinder with a bike, legs and a burpee. Keep moving and aim for 5-7 rounds.",
+    "strategy": [
+      "Part A: stop each rep 1 sec before you fail. Stay crisp.",
+      "Bike hard but steady, so you can still squat well.",
+      "Hold the squats unbroken and take your rest in the burpees."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written. Strict pull-ups and strict knee raises or toes-to-bar."
+      },
+      {
+        "name": "Intermediate",
+        "text": "Banded strict pull-ups, knee raises, DBs 2x 12.5/7.5 kg (2x 27.5/17 lb)."
+      },
+      {
+        "name": "Beginner",
+        "text": "Ring rows, lying leg raises, 6 bike cal, 6 squats, 6 step-back burpees."
+      }
+    ],
+    "focus": [
+      "gymnastics",
+      "pull",
+      "core",
+      "legs",
+      "engine"
+    ],
+    "caption": "Slow the pull down, speed up the legs. 💪\n\nWednesday WOD: Slow Pulls, Fast Legs\n\nA. Skill · EMOM 10 min\nOdd: 3-5 Strict pull-ups, 3-sec lowering\nEven: 5 Strict knee raises or toes-to-bar\n\nRest 3 min, then:\n\nB. AMRAP 12 min\n10/8 cal Assault/Echo bike\n8 DB front squats (2x 15/10 kg · 2x 35/22 lb)\n8 Burpees\n\nScaling:\n- Pull-ups: banded strict pull-ups or ring rows with a slow lowering\n- Core: hanging knee raises, or lying leg raises on the floor\n- Metcon: lighter DBs, step-back burpees, or 6 reps of each movement\n\nCoach note: Part A is about clean, controlled positions. Stop each rep one second before you fail. Part B is a steady grinder, so keep moving and aim for 5-7 rounds. If you have an injury or feel unsure, scale and talk to a coach or doctor. ⏱️\n\nPost your best strict pull-up minute and your rounds + reps in the comments!\n\nSend this to a training partner or tag them.\n\n#wod #functionalfitness #metcon #amrap",
+    "bilder": [
+      "bilder/2026-12-23-1.jpg",
+      "bilder/2026-12-23-2.jpg",
+      "bilder/2026-12-23-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2026-12-22",
     "veckodag": "Tuesday",
     "title": "Four Stations, Six Laps",
