@@ -1,5 +1,63 @@
 [
   {
+    "datum": "2026-12-24",
+    "veckodag": "Thursday",
+    "title": "Clean Lines, Hot Engine",
+    "format": "Every 2:00 x 6 + For Time · 9 min cap",
+    "workout": [
+      "A. Every 2:00 x 6 sets (12 min)",
+      "1 Hang squat clean + 1 Push jerk",
+      "Build to a heavy but crisp complex",
+      "Start ~45/30 kg · 100/65 lb",
+      "Rest 3 min, then:",
+      "B. 5 Rounds For Time (9 min cap)",
+      "10/8 cal Row",
+      "8 Hand-release push-ups",
+      "10 V-ups",
+      "Score A = top complex load",
+      "Score B = total time (or reps at the cap)"
+    ],
+    "scaling": [
+      "A: Hang power clean + push press, or use a lighter bar and own the positions.",
+      "B: Regular push-ups or incline push-ups on a box or rack. Tuck-ups instead of V-ups.",
+      "If anything hurts or feels off, scale it and talk to a coach or doctor."
+    ],
+    "stimulus": "Part A is about quality: fast elbows, a solid catch and a stable overhead lockout. Add load only when the last rep was clean. Part B is short and sharp. Hold a steady, hard pace and don't let the first two rounds run away from you.",
+    "strategy": [
+      "Part A: add weight only after a clean, fast rep.",
+      "Row hard but smooth. Save your arms for the push-ups.",
+      "Break the push-ups early: 4-4, then 5-3 as you tire."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written. Squat clean and push jerk, hand-release push-ups, V-ups."
+      },
+      {
+        "name": "Intermediate",
+        "text": "Hang power clean + push press at 35/25 kg · 75/55 lb. Regular push-ups."
+      },
+      {
+        "name": "Beginner",
+        "text": "Empty bar or light DBs for the complex. Incline push-ups, tuck-ups, 8/6 cal Row."
+      }
+    ],
+    "focus": [
+      "olympic lifting",
+      "clean",
+      "jerk",
+      "core",
+      "engine"
+    ],
+    "caption": "Two parts today: one clean complex, then a short sprint. 🔥\n\nA. Every 2:00 x 6 sets (12 min)\n1 Hang squat clean + 1 Push jerk\nBuild to a heavy but crisp complex\nStart ~45/30 kg · 100/65 lb\n\nRest 3 min, then:\n\nB. 5 Rounds For Time (9 min cap)\n10/8 cal Row\n8 Hand-release push-ups\n10 V-ups\n\nScaled options:\nA: Hang power clean + push press, or a lighter bar with clean positions.\nB: Regular or incline push-ups, tuck-ups instead of V-ups, 8/6 cal Row.\nIf you have an injury or feel unsure, scale it and talk to a coach or doctor.\n\nCoach note: Part A is about quality. Fast elbows, solid catch, stable lockout. Add load only when the last rep was clean. Part B is short and sharp. Hold a steady, hard pace and break the push-ups early.\n\nScore A = top complex load. Score B = total time (or reps at the cap). Post your numbers in the comments 💪\n\nSend this to your training partner or tag them in.\n\n#wod #workoutoftheday #functionalfitness #metcon #strengthtraining",
+    "bilder": [
+      "bilder/2026-12-24-1.jpg",
+      "bilder/2026-12-24-2.jpg",
+      "bilder/2026-12-24-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2026-12-23",
     "veckodag": "Wednesday",
     "title": "Slow Pulls, Fast Legs",
