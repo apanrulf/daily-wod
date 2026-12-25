@@ -1,5 +1,58 @@
 [
   {
+    "datum": "2026-12-25",
+    "veckodag": "Friday",
+    "title": "Pull, Pull, Run",
+    "format": "4 Rounds For Time · 15 min cap",
+    "workout": [
+      "4 Rounds For Time:",
+      "10 Sumo deadlift high pulls (35/25 kg · 75/55 lb)",
+      "8 Pull-ups",
+      "200 m Run",
+      "Time cap: 15 min",
+      "Target: 3:00-3:30 per round",
+      "Score = total time (or reps completed at the cap)"
+    ],
+    "scaling": [
+      "Pull-ups: banded or jumping pull-ups, or 10 ring rows.",
+      "Sumo deadlift high pulls: drop to a load you can move fast and clean.",
+      "Run: 150 m, or 12/9 cal Assault/Echo bike."
+    ],
+    "stimulus": "A steady, grinding couplet-plus-run. Keep every round close to the same pace and don't let the high pulls drain your grip before the pull-ups. The run is where you recover, so keep it controlled and smooth.",
+    "strategy": [
+      "Move the high pulls unbroken but crisp. Hips drive the bar.",
+      "Pull-ups: split 5-3 early, before your grip is gone.",
+      "Run easy for the first 100 m, then push the last stretch."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written: 35/25 kg bar, strict-kipping or kipping pull-ups, full 200 m run."
+      },
+      {
+        "name": "Intermediate",
+        "text": "30/20 kg high pulls, banded pull-ups, 200 m run."
+      },
+      {
+        "name": "Beginner",
+        "text": "20/15 kg high pulls, 10 ring rows, 150 m run or 12/9 cal bike."
+      }
+    ],
+    "focus": [
+      "posterior chain",
+      "pull",
+      "running",
+      "engine"
+    ],
+    "caption": "Two pulls and a run. Hold your pace and stay smooth. 🔥\n\n4 Rounds For Time (15 min cap):\n10 Sumo deadlift high pulls (35/25 kg · 75/55 lb)\n8 Pull-ups\n200 m Run\n\nTarget: 3:00-3:30 per round.\n\nScaled options:\n- Pull-ups: banded or jumping pull-ups, or 10 ring rows\n- High pulls: lighter bar, fast and clean (e.g. 20/15 kg · 45/35 lb)\n- Run: 150 m, or 12/9 cal Assault/Echo bike\n\nCoach note: Keep each round close to the same pace. Don't let the high pulls drain your grip before the pull-ups. Use the run to recover and finish strong. If you have an injury or you're unsure about a movement, scale it and check with a coach or doctor.\n\nPost your time (or reps at the cap) in the comments. 💪\n\nSend this to a training partner or tag them below.\n\n#wod #fortime #functionalfitness #conditioning",
+    "bilder": [
+      "bilder/2026-12-25-1.jpg",
+      "bilder/2026-12-25-2.jpg",
+      "bilder/2026-12-25-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2026-12-24",
     "veckodag": "Thursday",
     "title": "Clean Lines, Hot Engine",
