@@ -1,5 +1,62 @@
 [
   {
+    "datum": "2026-12-26",
+    "veckodag": "Saturday",
+    "title": "Team Engine Stack",
+    "format": "Partner · 4 Rounds For Time · 32 min cap",
+    "workout": [
+      "Teams of 2 · one works, one rests",
+      "4 Rounds For Time (team):",
+      "24/18 cal Assault/Echo bike",
+      "20 Barbell front squats (50/35 kg · 110/75 lb)",
+      "16 DB push presses (2x 15/10 kg · 2x 35/22 lb)",
+      "24 Sit-ups",
+      "Split reps any way you like",
+      "Only one partner works at a time",
+      "Time cap: 32 min",
+      "Target: 6:30-7:30 per round",
+      "Score = team time (or rounds + reps at the cap)"
+    ],
+    "scaling": [
+      "Front squats: 35/25 kg · 75/55 lb, or DB goblet squats",
+      "Push presses: lighter DBs (2x 10/7.5 kg · 2x 22/15 lb) or strict press",
+      "Bike: drop to 18/14 cal per round, or swap in the rower"
+    ],
+    "stimulus": "A steady team grind: long bike efforts, moderate legs, light shoulders. Stay smooth and keep every switch quick. Break the squats and presses before your legs and shoulders burn out.",
+    "strategy": [
+      "Split the bike in 6-8 cal chunks to keep power high.",
+      "Break squats early: sets of 5-10, then swap fast.",
+      "Rest partner racks the bar and DBs ready for the switch."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written: 50/35 kg front squats, 2x 15/10 kg DB push presses."
+      },
+      {
+        "name": "Intermediate",
+        "text": "Front squats 40/30 kg · 90/65 lb, DBs 2x 12.5/9 kg · 2x 27.5/20 lb, bike 20/15 cal."
+      },
+      {
+        "name": "Beginner",
+        "text": "DB goblet squats 15/10 kg · 35/22 lb, light strict press, bike 16/12 cal, 3 rounds."
+      }
+    ],
+    "focus": [
+      "engine",
+      "legs",
+      "shoulders",
+      "core"
+    ],
+    "caption": "Grab a partner. Four rounds, one working at a time, no standing around. 🔥\n\nTEAM ENGINE STACK\nPartner · 4 Rounds For Time · 32 min cap\n\nTeams of 2 · one works, one rests\n4 Rounds For Time (team):\n24/18 cal Assault/Echo bike\n20 Barbell front squats (50/35 kg · 110/75 lb)\n16 DB push presses (2x 15/10 kg · 2x 35/22 lb)\n24 Sit-ups\n\nSplit reps any way you like. Only one partner works at a time.\nTarget: 6:30-7:30 per round.\nScore = team time (or rounds + reps at the cap).\n\nScaled options:\n- Front squats 35/25 kg · 75/55 lb, or DB goblet squats\n- Push presses with lighter DBs (2x 10/7.5 kg · 2x 22/15 lb) or strict press\n- Bike 18/14 cal, or swap in the rower\n\nCoach note: This is a steady team grind. Long bike efforts, moderate legs, light shoulders. Stay smooth, switch fast, and break the squats and presses before you burn out. Hurt or unsure? Scale it and talk to a coach or doctor.\n\nPost your team time in the comments. 💪\n\nSend this to your training partner or tag them now.\n\n#wod #workoutoftheday #functionalfitness #conditioning #fortime",
+    "bilder": [
+      "bilder/2026-12-26-1.jpg",
+      "bilder/2026-12-26-2.jpg",
+      "bilder/2026-12-26-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2026-12-25",
     "veckodag": "Friday",
     "title": "Pull, Pull, Run",
