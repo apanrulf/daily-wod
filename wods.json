@@ -1,5 +1,63 @@
 [
   {
+    "datum": "2026-12-27",
+    "veckodag": "Sunday",
+    "title": "Easy Does It Sunday",
+    "format": "Active Recovery · 40 min easy",
+    "workout": [
+      "A. 24 min easy aerobic, Zone 1-2",
+      "4 Rounds: 3 min Row, 3 min Walk",
+      "Nose breathing, full sentences",
+      "B. 2 Rounds, no rush:",
+      "10/side Ankle rocks against a wall",
+      "30 sec Deep squat hold, hands on a rack",
+      "10 Wall slides, slow",
+      "C. Hold and breathe:",
+      "60 sec/side Standing quad stretch, hand on a rack",
+      "60 sec Seated forward fold, relaxed",
+      "3 min Knees on a box, slow nose breaths",
+      "No score today. Just show up and move."
+    ],
+    "scaling": [
+      "Swap the row for an easy bike or a longer walk",
+      "Cut part A to 3 rounds (18 min) or 2 rounds (12 min)",
+      "Skip the deep squat hold or sit to a box. Stay in a comfortable range."
+    ],
+    "stimulus": "This is a true recovery day. Keep your heart rate low, your breathing easy and every movement smooth. You should finish feeling better than when you started.",
+    "strategy": [
+      "Row at a pace where you can talk in full sentences.",
+      "Breathe out slowly in every stretch. Never force a range.",
+      "Stop each hold early if anything feels sharp."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written: 4 rounds of row and walk, then B and C."
+      },
+      {
+        "name": "Intermediate",
+        "text": "3 rounds of 3 min Row / 3 min Walk. Hold stretches 45 sec."
+      },
+      {
+        "name": "Beginner",
+        "text": "2 rounds of 3 min Bike / 3 min Walk. B once. Hold stretches 30 sec."
+      }
+    ],
+    "focus": [
+      "recovery",
+      "mobility",
+      "aerobic base",
+      "ankles, quads and shoulders"
+    ],
+    "caption": "Recovery is part of the program. Today we go easy so the next week goes hard. 💪\n\nActive Recovery · 40 min easy\n\nA. 24 min easy aerobic, Zone 1-2\n4 Rounds: 3 min Row, 3 min Walk\nNose breathing, full sentences\n\nB. 2 Rounds, no rush:\n10/side Ankle rocks against a wall\n30 sec Deep squat hold, hands on a rack\n10 Wall slides, slow\n\nC. Hold and breathe:\n60 sec/side Standing quad stretch, hand on a rack\n60 sec Seated forward fold, relaxed\n3 min Knees on a box, slow nose breaths\n\nNo score today. Just show up and move.\n\nScaled options:\n- Swap the row for an easy bike or a longer walk\n- Cut part A to 3 rounds (18 min) or 2 rounds (12 min)\n- Skip the deep squat hold or sit to a box. Stay in a comfortable range.\n\nCoach note: Keep your heart rate low, your breathing easy and every movement smooth. You should finish feeling better than when you started. If you have an injury or you're unsure about a movement, scale it and talk to a coach or doctor.\n\nHow did it feel? Drop your minutes and how you're feeling in the comments. ⏱️\n\nSend this to a training partner or tag them, and get a recovery day in together.\n\n#wod #workoutoftheday #functionalfitness #conditioning",
+    "bilder": [
+      "bilder/2026-12-27-1.jpg",
+      "bilder/2026-12-27-2.jpg",
+      "bilder/2026-12-27-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2026-12-26",
     "veckodag": "Saturday",
     "title": "Team Engine Stack",
