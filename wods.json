@@ -1,5 +1,61 @@
 [
   {
+    "datum": "2026-12-29",
+    "veckodag": "Tuesday",
+    "title": "Row Run Sandwich",
+    "format": "For Time · 30 min cap",
+    "workout": [
+      "For Time:",
+      "1000/800 m Row",
+      "800 m Run",
+      "80 Double-unders (or 160 Single-unders)",
+      "40 KB swings (24/16 kg · 53/35 lb)",
+      "800 m Run",
+      "1000/800 m Row",
+      "Time cap: 30 min",
+      "Target: 22-27 min",
+      "Score = total time (or last movement + reps at the cap)"
+    ],
+    "scaling": [
+      "Row 750/600 m, run 600 m, 60 Double-unders (or 120 Singles), 30 swings at 16/12 kg · 35/26 lb",
+      "No run? Swap each 800 m run for a 1000/800 m row",
+      "Injured or unsure? Scale the load and distance, and talk to a coach or doctor."
+    ],
+    "stimulus": "A long, steady engine piece. Hold a pace you could keep for 30 minutes, then empty the tank in the last row. The jump rope and swings are a change of rhythm, not a sprint.",
+    "strategy": [
+      "Row the first 1000 m at a pace you could hold for 20 min.",
+      "Break Double-unders early: sets of 20-25 beat one big fail.",
+      "Save a little for the last row and go hard in the final 500 m."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written: 1000/800 m rows, 800 m runs, 80 DU, 40 KB swings at 24/16 kg · 53/35 lb."
+      },
+      {
+        "name": "Intermediate",
+        "text": "Row 800/600 m, run 600 m, 60 DU (or 120 Singles), 40 swings at 16/12 kg · 35/26 lb."
+      },
+      {
+        "name": "Beginner",
+        "text": "Row 500 m, run 400 m, 90 Single-unders, 30 swings at 12/8 kg · 26/18 lb."
+      }
+    ],
+    "focus": [
+      "engine",
+      "monostructural",
+      "running",
+      "coordination"
+    ],
+    "caption": "Long and steady today. Row, run, rope, repeat. 🔥\n\nROW RUN SANDWICH\nFor Time · 30 min cap\n\n1000/800 m Row\n800 m Run\n80 Double-unders (or 160 Single-unders)\n40 KB swings (24/16 kg · 53/35 lb)\n800 m Run\n1000/800 m Row\n\nTarget: 22-27 min\n\nScaled options:\n- Row 750/600 m, run 600 m, 60 Double-unders (or 120 Singles), 30 swings at 16/12 kg · 35/26 lb\n- No run? Swap each 800 m run for a 1000/800 m row\n- Injured or unsure? Scale the load and distance, and talk to a coach or doctor.\n\nCoach note: Pace the first row like you'll be out here for 30 minutes. Rope and swings are a change of rhythm, not a sprint. Empty the tank in the last row. 💪\n\nPost your time (or where you were at the cap) in the comments!\n\nSend this to a training partner or tag them. Misery loves company.\n\n#wod #workoutoftheday #conditioning #fortime #functionalfitness",
+    "bilder": [
+      "bilder/2026-12-29-1.jpg",
+      "bilder/2026-12-29-2.jpg",
+      "bilder/2026-12-29-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2026-12-28",
     "veckodag": "Monday",
     "title": "Drive Heavy, Hop Fast",
