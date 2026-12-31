@@ -1,5 +1,63 @@
 [
   {
+    "datum": "2026-12-31",
+    "veckodag": "Thursday",
+    "title": "Snatch, Throw, Sprint",
+    "format": "Every 2:00 x 6 + For Time · 9 min cap",
+    "workout": [
+      "A. Every 2:00 x 6 sets (12 min)",
+      "1 Power snatch + 1 Overhead squat",
+      "Build to a heavy but crisp complex",
+      "Start ~40/30 kg · 90/65 lb",
+      "Rest 3 min, then:",
+      "B. 4 Rounds For Time (9 min cap)",
+      "10 Wall balls (9/6 kg · 20/14 lb)",
+      "8 Burpees",
+      "100 m Run",
+      "Score A = top complex load",
+      "Score B = total time (or reps at the cap)"
+    ],
+    "scaling": [
+      "A: Hang power snatch + overhead squat with a PVC pipe or light bar, or swap in a snatch-grip push press + overhead squat.",
+      "B: Wall balls 6/4 kg (14/9 lb), step-back burpees, 100 m brisk walk or jog.",
+      "Any pain or doubt: drop the load, scale, and check with a coach or doctor."
+    ],
+    "stimulus": "Part A is about speed under the bar and a stable overhead position, so keep every rep crisp and stop building when the bar path gets sloppy. Part B is a short, sharp sprint: hold a steady pace on the wall balls and keep moving through the burpees and run.",
+    "strategy": [
+      "Build in 2-5 kg jumps. Miss nothing, stay crisp.",
+      "Wall balls: 2 sets of 5, and don't let them linger.",
+      "Run the 100 m hard, then settle your breath on the next wall balls."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written: power snatch + OHS, wall balls 9/6 kg, burpees, 100 m run."
+      },
+      {
+        "name": "Intermediate",
+        "text": "Start ~30/20 kg · 65/45 lb. Wall balls 6/4 kg, step-back burpees."
+      },
+      {
+        "name": "Beginner",
+        "text": "PVC or empty bar technique work. Wall balls 4 kg, 8 step-back burpees, 100 m walk."
+      }
+    ],
+    "focus": [
+      "olympic lifting",
+      "snatch",
+      "overhead stability",
+      "legs",
+      "engine"
+    ],
+    "caption": "Thursday means barbell work. Snatch first, then a short sprint to finish. 🔥\n\nA. Every 2:00 x 6 sets (12 min)\n1 Power snatch + 1 Overhead squat\nBuild to a heavy but crisp complex\nStart ~40/30 kg · 90/65 lb\n\nRest 3 min, then:\n\nB. 4 Rounds For Time (9 min cap)\n10 Wall balls (9/6 kg · 20/14 lb)\n8 Burpees\n100 m Run\n\nScaled options:\nA: Hang power snatch + overhead squat with a PVC pipe or light bar, or a snatch-grip push press + overhead squat.\nB: Wall balls 6/4 kg (14/9 lb), step-back burpees, 100 m brisk walk or jog.\n\nCoach note: Part A is about speed under the bar and a stable overhead position. Stop building when the bar path gets sloppy. Part B is a short, sharp sprint, so hold a steady pace on the wall balls and keep moving through the burpees and run.\n\nScore A = top complex load. Score B = total time (or reps at the cap). Post your numbers in the comments! 💪\n\nAny pain or doubt? Scale the workout and check with a coach or doctor.\n\nSend this workout to your training partner or tag them below.\n\n#wod #workoutoftheday #functionalfitness #strengthtraining #metcon",
+    "bilder": [
+      "bilder/2026-12-31-1.jpg",
+      "bilder/2026-12-31-2.jpg",
+      "bilder/2026-12-31-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2026-12-30",
     "veckodag": "Wednesday",
     "title": "Swing, Step, Row",
