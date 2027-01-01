@@ -1,5 +1,57 @@
 [
   {
+    "datum": "2027-01-01",
+    "veckodag": "Friday",
+    "title": "Swing, Push, Spin",
+    "format": "5 Rounds For Time · 14 min cap",
+    "workout": [
+      "5 Rounds For Time:",
+      "15 KB swings (24/16 kg · 53/35 lb)",
+      "10 Push-ups (chest to floor)",
+      "10/8 cal Assault/Echo bike",
+      "Time cap: 14 min",
+      "Target: 2:25-2:50 per round",
+      "Score = total time (or rounds + reps at the cap)"
+    ],
+    "scaling": [
+      "Lighter KB (16/12 kg · 35/26 lb) and incline push-ups with hands on a bar or box",
+      "Bike 8/6 cal, or cut to 4 rounds if the cap is a stretch"
+    ],
+    "stimulus": "A fast, steady triplet. It should feel like a hard, even effort with no long rests. Keep the swings smooth, and stay on the bike at a pace you can repeat five times.",
+    "strategy": [
+      "Swings unbroken for 3 rounds, then split 8-7 if your grip or back tires.",
+      "Push-ups: go in sets of 5 and leave the floor quickly.",
+      "Hold a steady bike pace. Don't sprint round 1."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written: 24/16 kg swings, full push-ups, 10/8 cal bike."
+      },
+      {
+        "name": "Intermediate",
+        "text": "20/12 kg (44/26 lb) swings, push-ups from the knees if needed, 8/6 cal bike."
+      },
+      {
+        "name": "Beginner",
+        "text": "4 rounds: 16/12 kg swings, 8 incline push-ups, 6/5 cal bike."
+      }
+    ],
+    "focus": [
+      "posterior chain",
+      "push",
+      "engine",
+      "full body"
+    ],
+    "caption": "Happy Friday. Five rounds, one steady pace. 🔥\n\n5 Rounds For Time (14 min cap):\n15 KB swings (24/16 kg · 53/35 lb)\n10 Push-ups (chest to floor)\n10/8 cal Assault/Echo bike\n\nTarget: 2:25-2:50 per round.\n\nScaled options:\n- Lighter KB (16/12 kg · 35/26 lb) and incline push-ups\n- Bike 8/6 cal, or do 4 rounds\n\nCoach note: This should feel like a hard, even effort with no long rests. Keep the swings smooth and don't sprint the first bike. Swings: unbroken early, then split 8-7 if needed. Push-ups: sets of 5, then off the floor. If you have an injury or you're unsure about a movement, scale it and talk to a coach or doctor.\n\nPost your time (or rounds + reps at the cap) in the comments. 💪\n\nSend this workout to your training partner or tag them.\n\n#wod #workoutoftheday #functionalfitness #fortime #conditioning",
+    "bilder": [
+      "bilder/2027-01-01-1.jpg",
+      "bilder/2027-01-01-2.jpg",
+      "bilder/2027-01-01-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2026-12-31",
     "veckodag": "Thursday",
     "title": "Snatch, Throw, Sprint",
