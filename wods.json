@@ -1,5 +1,63 @@
 [
   {
+    "datum": "2027-01-02",
+    "veckodag": "Saturday",
+    "title": "Run, Hang, Squat, Row",
+    "format": "Partner · 4 Rounds For Time · 32 min cap",
+    "workout": [
+      "Teams of 2 · one works, one rests",
+      "4 Rounds For Time (team):",
+      "400 m Run (one runs, or split 200/200)",
+      "16 Toes-to-bar",
+      "20 DB goblet squats (22.5/15 kg · 50/35 lb)",
+      "20/15 cal Row",
+      "Split reps any way you like",
+      "Only one partner works at a time",
+      "Time cap: 32 min",
+      "Target: 6:30-7:30 per round",
+      "Score = team time (or rounds + reps at the cap)"
+    ],
+    "scaling": [
+      "Toes-to-bar: knee raises or hanging tuck-ups, or 20 V-ups",
+      "Goblet squats: lighter DB (15/10 kg · 35/22 lb) or air squats",
+      "Run: 500/400 m Row or 20/15 cal Bike instead of the 400 m run"
+    ],
+    "stimulus": "A steady team grind where the hanging work and the run decide your pace. Keep the run smooth, and break the toes-to-bar into small sets before your grip gives out. Switch early and often so nobody redlines.",
+    "strategy": [
+      "Run at a pace you can hold for all 4 rounds.",
+      "Split T2B in small sets, e.g. 4-4-4-4. Switch before failure.",
+      "Use the row and squats to recover your breathing."
+    ],
+    "levels": [
+      {
+        "name": "Rx",
+        "text": "As written: 16 toes-to-bar, 22.5/15 kg goblets, 400 m run each round."
+      },
+      {
+        "name": "Intermediate",
+        "text": "Hanging knee raises, 15/10 kg DB goblets, 400 m run or 500/400 m row."
+      },
+      {
+        "name": "Beginner",
+        "text": "12 V-ups, 10/7 kg goblet squats, 300 m run or 15/12 cal bike, 3 rounds."
+      }
+    ],
+    "focus": [
+      "pull",
+      "core",
+      "running",
+      "engine",
+      "legs"
+    ],
+    "caption": "Grab a partner. Saturday is for team grind. 🔥\n\nPartner · 4 Rounds For Time (team) · 32 min cap\nTeams of 2, one works while one rests.\n\nEach round:\n400 m Run (one runs, or split 200/200)\n16 Toes-to-bar\n20 DB goblet squats (22.5/15 kg · 50/35 lb)\n20/15 cal Row\n\nSplit reps any way you like. Only one partner works at a time.\nTarget: 6:30-7:30 per round.\nScore = team time (or rounds + reps at the cap).\n\nScaled options:\n- Toes-to-bar: knee raises or hanging tuck-ups, or 20 V-ups\n- Goblet squats: 15/10 kg · 35/22 lb DB or air squats\n- Run: 500/400 m Row or 20/15 cal Bike\n\nCoach note: Keep the run smooth and break the toes-to-bar into small sets before your grip goes. Switch early and often so nobody redlines. If you have an injury or are unsure about a movement, scale it and talk to a coach or doctor. 💪\n\nPost your team time and scaling in the comments!\n\nSend this to your training partner or tag them.\n\n#wod #workoutoftheday #functionalfitness #fortime #conditioning",
+    "bilder": [
+      "bilder/2027-01-02-1.jpg",
+      "bilder/2027-01-02-2.jpg",
+      "bilder/2027-01-02-3.jpg"
+    ],
+    "status": "redo"
+  },
+  {
     "datum": "2027-01-01",
     "veckodag": "Friday",
     "title": "Swing, Push, Spin",
